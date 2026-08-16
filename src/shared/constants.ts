@@ -1,0 +1,111 @@
+export const GOOGLE_FORMS_URL_PATTERN = /^https:\/\/docs\.google\.com\/forms\//;
+
+export const CURRENT_STORAGE_VERSION = 1;
+
+export const PROFILE_CANONICAL_KEYS = [
+  'full_name',
+  'first_name',
+  'last_name',
+  'email',
+  'phone',
+  'city',
+  'state',
+  'country',
+  'pincode',
+  'current_address',
+  'permanent_address',
+  'date_of_birth',
+  'age',
+  'gender',
+  'college',
+  'university',
+  'degree',
+  'branch',
+  'graduation_year',
+  'company',
+  'job_title',
+  'experience',
+  'salary',
+  'github',
+  'linkedin',
+  'portfolio',
+] as const;
+
+export type ProfileCanonicalKey = (typeof PROFILE_CANONICAL_KEYS)[number];
+
+export const QUALIFIERS = [
+  'current',
+  'permanent',
+  'previous',
+  'present',
+  'former',
+  'primary',
+  'secondary',
+  'personal',
+  'work',
+  'home',
+  'office',
+  'official',
+  'alternate',
+  'residential',
+  'highest',
+] as const;
+
+export type Qualifier = (typeof QUALIFIERS)[number];
+
+export const QUESTION_FRAMING_WORDS = new Set([
+  'what',
+  'is',
+  'are',
+  'your',
+  'please',
+  'enter',
+  'provide',
+  'select',
+  'choose',
+  'which',
+  'where',
+  'when',
+  'how',
+  'do',
+  'did',
+  'does',
+  'the',
+  'a',
+  'an',
+  'of',
+  'for',
+  'to',
+  'in',
+  'on',
+  'at',
+  'by',
+  'with',
+  'from',
+  'about',
+  'tell',
+  'us',
+  'me',
+  'my',
+  'you',
+  'we',
+  'our',
+  'their',
+  'his',
+  'her',
+  'its',
+]);
+
+export const AMBIGUOUS_SHORT_KEYS = new Set([
+  'name',
+  'address',
+  'email',
+  'phone',
+  'number',
+  'company',
+  'title',
+  'date',
+  'id',
+]);
+
+export const DEBUG_PREFIX = '[FormMemoryAutofill]';

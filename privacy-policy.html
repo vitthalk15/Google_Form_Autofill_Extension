@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Privacy Policy for the Form Memory Autofill browser extension." />
+    <title>Privacy Policy — Form Memory Autofill</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --accent: #2563eb;
+        --accent-soft: #eff6ff;
+        --max-width: 48rem;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1220;
+          --surface: #111827;
+          --text: #e5e7eb;
+          --muted: #94a3b8;
+          --border: #1f2937;
+          --accent: #60a5fa;
+          --accent-soft: #172554;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.65;
+        color: var(--text);
+        background: var(--bg);
+      }
+
+      .page {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 2rem 1.25rem 4rem;
+      }
+
+      header {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1rem;
+        padding: 2rem 1.5rem;
+        margin-bottom: 2rem;
+      }
+
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: clamp(1.75rem, 4vw, 2.25rem);
+        line-height: 1.2;
+      }
+
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+        font-size: 1rem;
+      }
+
+      .meta {
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      main section {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+      }
+
+      h2 {
+        margin: 0 0 0.75rem;
+        font-size: 1.25rem;
+        line-height: 1.3;
+      }
+
+      p,
+      ul,
+      ol {
+        margin: 0 0 1rem;
+      }
+
+      p:last-child,
+      ul:last-child,
+      ol:last-child {
+        margin-bottom: 0;
+      }
+
+      ul,
+      ol {
+        padding-left: 1.35rem;
+      }
+
+      li + li {
+        margin-top: 0.35rem;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+
+      .notice {
+        background: var(--accent-soft);
+        border: 1px solid var(--border);
+        border-radius: 0.75rem;
+        padding: 1rem 1.125rem;
+        margin-top: 0.75rem;
+      }
+
+      .notice strong {
+        display: block;
+        margin-bottom: 0.35rem;
+      }
+
+      nav {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1rem;
+        padding: 1.25rem 1.5rem;
+        margin-bottom: 1.5rem;
+      }
+
+      nav h2 {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+      }
+
+      nav ol {
+        margin: 0;
+        padding-left: 1.25rem;
+      }
+
+      footer {
+        margin-top: 2rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">Form Memory Autofill</p>
+        <p class="meta">
+          <strong>Last updated:</strong> August 16, 2026<br />
+          <strong>Extension:</strong> Form Memory Autofill (Manifest V3 browser extension)
+        </p>
+      </header>
+
+      <nav aria-label="Table of contents">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#information-stored">Information Stored</a></li>
+          <li><a href="#form-information">Form Information Processed in the Browser</a></li>
+          <li><a href="#user-triggered">User-Triggered Operation</a></li>
+          <li><a href="#local-storage">Local Storage</a></li>
+          <li><a href="#data-sharing">Data Sharing</a></li>
+          <li><a href="#retention-deletion">Data Retention and Deletion</a></li>
+          <li><a href="#sensitive-information">Sensitive Information</a></li>
+          <li><a href="#permissions">Browser Permissions</a></li>
+          <li><a href="#network-requests">Network Requests</a></li>
+          <li><a href="#third-parties">Third Parties</a></li>
+          <li><a href="#children">Children's Privacy</a></li>
+          <li><a href="#changes">Changes to This Policy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <main>
+        <section id="introduction">
+          <h2>1. Introduction</h2>
+          <p>
+            Form Memory Autofill is a browser extension that helps you manually populate supported online
+            forms using answers you have previously saved in the extension's local answer memory.
+          </p>
+          <p>
+            Based on the current implementation, the extension is designed to operate locally in your
+            browser. It does not include a developer-operated backend for storing your saved answers or
+            for performing autofill on your behalf.
+          </p>
+          <p>
+            At the time of this policy, the extension supports Google Forms pages at
+            <code>https://docs.google.com/forms/*</code>.
+          </p>
+        </section>
+
+        <section id="information-stored">
+          <h2>2. Information Stored</h2>
+          <p>
+            The extension stores information only when you explicitly save it. The primary stored data is
+            your <strong>Personal Answer Memory</strong>, which may include entries such as:
+          </p>
+          <ul>
+            <li>A question label or display key you provide or confirm</li>
+            <li>A canonical key used for matching (for example, <code>full_name</code> or <code>email</code>)</li>
+            <li>The answer value you choose to save (text or, where applicable, multiple selected values)</li>
+            <li>The original question text associated with the saved answer</li>
+            <li>Optional aliases and metadata used for matching (such as entity, intent, qualifiers, or question type)</li>
+            <li>Timestamps and a local usage count for each saved answer</li>
+          </ul>
+          <p>
+            Depending on what you choose to save, this information may include personal details such as
+            your name, email address, phone number, address, education details, employment details, or
+            other form answers. The extension does not require you to save any particular category of
+            information, and it does not intentionally collect every possible type of personal data by
+            default.
+          </p>
+          <p>
+            The extension's local storage schema also includes a profile object and extension settings
+            (such as matching thresholds and an optional debug mode). Based on the current implementation,
+            the main user-facing memory manager focuses on saved answer entries.
+          </p>
+          <p>
+            All saved answer memory is provided and controlled by you. The extension does not silently
+            create saved answers without an explicit user action such as saving from the popup or memory
+            manager.
+          </p>
+        </section>
+
+        <section id="form-information">
+          <h2>3. Form Information Processed in the Browser</h2>
+          <p>
+            When you explicitly start autofill, the extension may inspect and process relevant question
+            text and form-field information from the active supported form page in your browser so it can
+            match saved answers and populate fields.
+          </p>
+          <p>
+            This processing happens locally in the browser during an autofill session. Based on the current
+            implementation, parsed form information is used to:
+          </p>
+          <ul>
+            <li>Identify questions and field types on a supported Google Form</li>
+            <li>Match questions against your locally stored answer memory</li>
+            <li>Fill matched fields and verify filled values when applicable</li>
+            <li>Suggest candidates for optional "Add to Memory" actions after autofill</li>
+          </ul>
+          <p>
+            This temporary in-browser processing is different from long-term storage. Parsed page content
+            is not transmitted to the developer's servers by the extension's core functionality.
+          </p>
+        </section>
+
+        <section id="user-triggered">
+          <h2>4. User-Triggered Operation</h2>
+          <p>Based on the current implementation:</p>
+          <ul>
+            <li>
+              The extension does not automatically autofill forms simply because a supported page is
+              opened.
+            </li>
+            <li>
+              Autofill begins only after you explicitly click <strong>AUTOFILL</strong> in the extension
+              popup.
+            </li>
+            <li>
+              Saving a new answer requires an explicit user action, such as using Add to Memory or saving
+              through the memory manager.
+            </li>
+            <li>
+              The extension does not submit forms, does not call programmatic form submission methods, and
+              does not automatically click submit buttons.
+            </li>
+            <li>
+              You remain responsible for reviewing populated fields and submitting the form manually if
+              you choose to submit it.
+            </li>
+          </ul>
+        </section>
+
+        <section id="local-storage">
+          <h2>5. Local Storage</h2>
+          <p>
+            Saved answer memory and extension settings are stored locally using the browser extension
+            storage API. In Chromium-based browsers, this is implemented through
+            <code>chrome.storage.local</code>.
+          </p>
+          <p>
+            Based on the current implementation, saved answer memory is stored under the local storage key
+            <code>form_memory_autofill_v1</code> on your device.
+          </p>
+          <p>
+            The developer does not receive your saved answer memory through the extension's normal
+            operation. The extension does not send saved answers to developer-operated servers for storage,
+            synchronization, or autofill functionality.
+          </p>
+        </section>
+
+        <section id="data-sharing">
+          <h2>6. Data Sharing</h2>
+          <p>Based on the current implementation, the extension:</p>
+          <ul>
+            <li>Does not sell user data</li>
+            <li>Does not rent user data</li>
+            <li>Does not share stored answer memory with third parties for advertising or analytics</li>
+            <li>Does not include advertising or behavioral tracking</li>
+            <li>Does not include analytics or telemetry services that transmit usage data to the developer</li>
+          </ul>
+          <p>
+            Communication inside the extension uses browser extension messaging APIs
+            (<code>chrome.runtime.sendMessage</code> and <code>chrome.tabs.sendMessage</code>) to connect
+            the popup, options page, service worker, and content script on your device. This is internal
+            extension communication, not remote data sharing.
+          </p>
+        </section>
+
+        <section id="retention-deletion">
+          <h2>7. Data Retention and Deletion</h2>
+          <p>You control your locally stored answers. Through the extension's memory manager, you can:</p>
+          <ul>
+            <li>View saved answers</li>
+            <li>Edit saved answers</li>
+            <li>Delete individual saved answers</li>
+            <li>Delete all saved answers</li>
+          </ul>
+          <p>
+            The extension also supports local import and export of your saved data as a JSON file initiated
+            by you. Export creates a file download on your device. Import reads a file you select and
+            merges or replaces local data according to your choice. Any exported file is under your control,
+            and you are responsible for storing or sharing that file securely.
+          </p>
+          <p>
+            Removing the extension from your browser may remove locally stored extension data, depending on
+            your browser's behavior.
+          </p>
+        </section>
+
+        <section id="sensitive-information">
+          <h2>8. Sensitive Information</h2>
+          <div class="notice">
+            <strong>Important warning</strong>
+            Do not store passwords, authentication credentials, payment card numbers, financial account
+            details, health information, government ID numbers, or other highly sensitive information in
+            the extension unless you accept the risk of keeping that information in local browser storage.
+          </div>
+          <p>
+            The current implementation does not provide special protections tailored to highly sensitive
+            categories of data, and it does not technically prevent you from entering such information if
+            you choose to save it as an answer.
+          </p>
+        </section>
+
+        <section id="permissions">
+          <h2>9. Browser Permissions</h2>
+          <p>The current extension manifest requests the following permissions:</p>
+          <ul>
+            <li>
+              <strong><code>storage</code></strong> — to store saved answer memory and extension settings
+              locally on your device.
+            </li>
+            <li>
+              <strong><code>activeTab</code></strong> — to interact with the currently active browser tab
+              after you take action in the extension, such as starting autofill or checking page status.
+            </li>
+            <li>
+              <strong><code>https://docs.google.com/forms/*</code></strong> — host access for the content
+              script on supported Google Forms pages so the extension can inspect and fill form fields when
+              you explicitly request autofill.
+            </li>
+          </ul>
+          <p>
+            The extension also includes an options page and popup UI, a background service worker, and a
+            content script matched to Google Forms pages.
+          </p>
+        </section>
+
+        <section id="network-requests">
+          <h2>10. Network Requests</h2>
+          <p>
+            Based on review of the current extension source code, the extension does not use
+            <code>fetch</code>, <code>XMLHttpRequest</code>, <code>WebSocket</code>, or similar network
+            APIs to transmit saved answer memory to a remote server for autofill functionality.
+          </p>
+          <p>
+            The extension is intended to operate on supported form pages already loaded in your browser.
+            It does not introduce a separate cloud service for matching or storage.
+          </p>
+          <p>
+            If optional debug mode is enabled in extension settings, diagnostic messages may be written to
+            the browser's local developer console on your device. This logging does not send data to the
+            developer.
+          </p>
+        </section>
+
+        <section id="third-parties">
+          <h2>11. Third Parties</h2>
+          <p>
+            Based on the current implementation, the extension does not use third-party analytics,
+            advertising, telemetry, or remote data-processing services as part of its runtime
+            functionality.
+          </p>
+          <p>
+            The extension runs on web form pages that are operated by third parties (for example, Google
+            Forms). Any information you submit directly to those websites is governed by those websites'
+            own terms and privacy practices, not this policy.
+          </p>
+        </section>
+
+        <section id="children">
+          <h2>12. Children's Privacy</h2>
+          <p>
+            Form Memory Autofill is a general-purpose productivity tool and is not specifically directed
+            toward children. Users should not use the extension to store sensitive information belonging to
+            children unless they are authorized to do so and understand the local-storage implications.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>13. Changes to This Privacy Policy</h2>
+          <p>
+            This privacy policy may be updated if the extension's functionality or data practices change.
+            When updated, the revised policy will be published at the same URL with a new "Last updated"
+            date.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>14. Contact</h2>
+          <p>
+            If you have questions about this privacy policy or the extension's data practices, contact:
+          </p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">YOUR_SUPPORT_EMAIL@example.com</a>
+          </p>
+          <p>
+            Replace the placeholder address above with your public support email before publishing this
+            page for store submission.
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <p>&copy; 2026 Form Memory Autofill. This page is a standalone privacy policy for the browser extension.</p>
+      </footer>
+    </div>
+  </body>
+</html>

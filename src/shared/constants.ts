@@ -108,4 +108,4 @@ export const AMBIGUOUS_SHORT_KEYS = new Set([
   'id',
 ]);
 
-export const DEBUG_PREFIX = '[FormMemoryAutofill]';
+export const DEBUG_PREFIX = '[GoogleFormAutofill]';

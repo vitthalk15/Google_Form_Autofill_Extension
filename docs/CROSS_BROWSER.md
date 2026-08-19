@@ -1,6 +1,6 @@
 # Cross-Browser Chromium Compatibility
 
-Form Memory Autofill is a **single codebase, single Manifest V3 build** intended for all major Chromium-based browsers.
+Google Form Autofill is a **single codebase, single Manifest V3 build** intended for all major Chromium-based browsers.
 
 ## Supported browsers
 

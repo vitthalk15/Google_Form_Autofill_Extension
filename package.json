@@ -1,7 +1,7 @@
 {
-  "name": "form-memory-autofill",
+  "name": "google-form-autofill",
   "version": "1.0.0",
-  "description": "Cross-browser Chromium extension that autofills Google Forms from locally stored Personal Answer Memory",
+  "description": "Google Form Autofill — Chromium extension that autofills Google Forms from locally stored Personal Answer Memory",
   "private": true,
   "type": "module",
   "scripts": {

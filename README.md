@@ -1,4 +1,4 @@
-# Form Memory Autofill
+# Google Form Autofill
 
 Cross-browser Chromium extension (Manifest V3) that autofills Google Forms from locally stored Personal Answer Memory.
 
@@ -8,7 +8,7 @@ Works with one codebase and one build (`dist/`) loadable in Chrome, Edge, Brave,
 
 ## Install
 
-- **Microsoft Edge:** [Google form Autofill on Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-form-autofill/cobkbkopmbcdmomedpmkfcplaajomppj)
+- **Microsoft Edge:** [Google Form Autofill on Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-form-autofill/cobkbkopmbcdmomedpmkfcplaajomppj)
 
 See [docs/CROSS_BROWSER.md](docs/CROSS_BROWSER.md) and [docs/RELEASE.md](docs/RELEASE.md).
 
@@ -53,7 +53,7 @@ npm run typecheck
 npm run release
 ```
 
-Creates `releases/Form-Memory-Autofill-v<version>.zip` with `manifest.json` at the ZIP root.
+Creates `releases/Google-Form-Autofill-v<version>.zip` with `manifest.json` at the ZIP root.
 
 ## Architecture
 

@@ -12,7 +12,7 @@ export function assertNoSubmission(element: Element | null): void {
     const original = (element as HTMLFormElement)[method]?.bind(element);
     if (typeof original === 'function') {
       (element as HTMLFormElement)[method] = () => {
-        console.warn('[FormMemoryAutofill] BLOCKED: form submission attempt via', method);
+        console.warn('[GoogleFormAutofill] BLOCKED: form submission attempt via', method);
         throw new Error(`Form submission via ${method}() is forbidden by extension policy`);
       };
     }

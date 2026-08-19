@@ -1,7 +1,7 @@
 /**
  * Creates a production release ZIP from dist/.
  *
- * Output: releases/Form-Memory-Autofill-v<version>.zip
+ * Output: releases/Google-Form-Autofill-v<version>.zip
  * ZIP root contains manifest.json, assets/, public/icons/, etc.
  */
 import { readFileSync, mkdirSync, existsSync, readdirSync, statSync } from 'fs';
@@ -16,7 +16,7 @@ const releasesDir = join(root, 'releases');
 
 const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf-8'));
 const version = pkg.version;
-const zipName = `Form-Memory-Autofill-v${version}.zip`;
+const zipName = `Google-Form-Autofill-v${version}.zip`;
 const zipPath = join(releasesDir, zipName);
 
 const EXCLUDED_FROM_ZIP = new Set([

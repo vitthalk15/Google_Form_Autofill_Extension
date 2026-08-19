@@ -40,13 +40,13 @@ npm run release
 This runs `npm run build` then creates:
 
 ```
-releases/Form-Memory-Autofill-v<version>.zip
+releases/Google-Form-Autofill-v<version>.zip
 ```
 
 The ZIP root contains production files directly:
 
 ```
-Form-Memory-Autofill-v1.0.0.zip
+Google-Form-Autofill-v1.0.0.zip
 ├── manifest.json
 ├── public/icons/
 ├── assets/
@@ -75,7 +75,7 @@ Steps (all browsers):
 
 ## Install from ZIP
 
-1. Extract `Form-Memory-Autofill-v<version>.zip` to a folder
+1. Extract `Google-Form-Autofill-v<version>.zip` to a folder
 2. Load unpacked pointing at the **extracted folder root** (where `manifest.json` is)
 
 ## Version bump

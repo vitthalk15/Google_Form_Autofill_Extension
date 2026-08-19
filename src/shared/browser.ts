@@ -1,7 +1,7 @@
 /**
  * Chromium extension API compatibility layer.
  *
- * Form Memory Autofill targets Chromium-based browsers that support Manifest V3:
+ * Google Form Autofill targets Chromium-based browsers that support Manifest V3:
  * Chrome, Microsoft Edge, Brave, Opera, Vivaldi, and compatible derivatives.
  *
  * These browsers expose the standard `chrome.*` namespace for extension APIs.

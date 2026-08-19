@@ -137,7 +137,7 @@ export default function App() {
   return (
     <div className="p-4 bg-gray-50 min-h-[200px]">
       <header className="mb-4">
-        <h1 className="text-lg font-semibold text-gray-900">Form Memory Autofill</h1>
+        <h1 className="text-lg font-semibold text-gray-900">Google Form Autofill</h1>
         <p className="text-xs text-gray-500 mt-1">Autofill only. Never submits forms.</p>
       </header>
 

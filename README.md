@@ -6,6 +6,10 @@ Cross-browser Chromium extension (Manifest V3) that autofills Google Forms from 
 
 Works with one codebase and one build (`dist/`) loadable in Chrome, Edge, Brave, Opera, Vivaldi, and compatible Chromium browsers.
 
+## Install
+
+- **Microsoft Edge:** [Google form Autofill on Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-form-autofill/cobkbkopmbcdmomedpmkfcplaajomppj)
+
 See [docs/CROSS_BROWSER.md](docs/CROSS_BROWSER.md) and [docs/RELEASE.md](docs/RELEASE.md).
 
 ## Features

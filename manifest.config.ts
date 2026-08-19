@@ -3,7 +3,7 @@ import packageJson from './package.json';
 
 export default defineManifest({
   manifest_version: 3,
-  name: 'Form Memory Autofill',
+  name: 'Google form Autofill',
   version: packageJson.version,
   description:
     'Cross-browser Chromium extension that autofills Google Forms from locally stored Personal Answer Memory',
@@ -15,7 +15,7 @@ export default defineManifest({
   },
   action: {
     default_popup: 'src/popup/index.html',
-    default_title: 'Form Memory Autofill',
+    default_title: 'Google form Autofill',
   },
   options_page: 'src/options/index.html',
   content_scripts: [
